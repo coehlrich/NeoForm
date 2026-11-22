@@ -1,6 +1,6 @@
 --- a/com/mojang/renderpearl/backend/vulkan/init/FeatureSet.java
 +++ b/com/mojang/renderpearl/backend/vulkan/init/FeatureSet.java
-@@ -12,6 +_,13 @@
+@@ -13,6 +_,13 @@
  import org.lwjgl.vulkan.VkPhysicalDeviceFeatures2;
  
  public record FeatureSet(String name, Set<String> extensions, Set<VulkanFeature> features, FeatureSet.Condition condition) {
