@@ -334,7 +334,7 @@ public abstract class NeoFormWorkspacePlugin implements Plugin<Project> {
             NeoFormSideExtension side) {
 
         var eclipseCompiler = project.getConfigurations().dependencyScope("eclipseCompiler", spec -> {
-            spec.getDependencies().add(project.getDependencyFactory().create("org.eclipse.jdt:ecj:3.46.100"));
+            spec.getDependencies().add(project.getDependencyFactory().create("org.eclipse.jdt:ecj:3.47.0"));
         });
         var eclipseCompilerClasspath = project.getConfigurations().resolvable("eclipseCompilerClasspath", spec -> {
             spec.extendsFrom(eclipseCompiler.get());
