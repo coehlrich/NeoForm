@@ -9,3 +9,12 @@
      }
  
      @Override
+@@ -240,7 +_,7 @@
+         GoatAi.initMemories(this, random);
+         this.setScreamingGoat(random.nextDouble() < 0.02);
+         this.ageBoundaryReached();
+-        if (!this.isBaby() && random.nextFloat() < 0.1F) {
++        if (!this.isBaby() && (double) random.nextFloat() < 0.1F) {
+             EntityDataAccessor<Boolean> hornToRemove = random.nextBoolean() ? DATA_HAS_LEFT_HORN : DATA_HAS_RIGHT_HORN;
+             this.entityData.set(hornToRemove, false);
+         }

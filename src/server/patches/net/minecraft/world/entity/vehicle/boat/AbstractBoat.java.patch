@@ -1,0 +1,13 @@
+--- a/net/minecraft/world/entity/vehicle/boat/AbstractBoat.java
++++ b/net/minecraft/world/entity/vehicle/boat/AbstractBoat.java
+@@ -255,8 +_,8 @@
+         for (int i = 0; i <= 1; i++) {
+             if (this.getPaddleState(i)) {
+                 if (!this.isSilent()
+-                    && this.paddlePositions[i] % (float) (Math.PI * 2) <= (float) (Math.PI / 4)
+-                    && (this.paddlePositions[i] + (float) (Math.PI / 8)) % (float) (Math.PI * 2) >= (float) (Math.PI / 4)) {
++                    && this.paddlePositions[i] % (float) (Math.PI * 2) <= (double) (float) (Math.PI / 4)
++                    && (this.paddlePositions[i] + (float) (Math.PI / 8)) % (float) (Math.PI * 2) >= (double) (float) (Math.PI / 4)) {
+                     SoundEvent sound = this.getPaddleSound();
+                     if (sound != null) {
+                         Vec3 viewVector = this.getViewVector(1.0F);
